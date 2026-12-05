@@ -490,3 +490,108 @@ nav {
   }
 }
 
+
+/* ---- Featured projects ---- */
+.featured{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+
+.feature{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.feature-img{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.feature-img--text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #35039C 0%, #6e45e2 100%);
+    color: white;
+    font-family: 'Days One', sans-serif;
+    font-size: 22px;
+}
+
+.feature-body{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px 22px 24px;
+    text-align: left;
+    color: #222;
+}
+
+.feature-body h3{
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #35039C;
+}
+
+.feature-body p{
+    margin: 0 0 14px;
+    line-height: 1.5;
+}
+
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px;
+}
+
+.tags li{
+    background-color: #efeafd;
+    color: #35039C;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.feature-btn{
+    align-self: flex-start;
+    margin-top: auto;
+    background-color: #35039C;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.feature-btn:hover{
+    background-color: #6e45e2;
+}
+
+.feature-body .note{
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.earlier-title{
+    text-align: center;
+    color: white;
+    margin: 20px 0 0;
+}

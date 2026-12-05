@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teo's Portfolio site</title>
+    <title>Theodore Andronikou - Portfolio</title>
 
     <link href="normalize.css" rel="stylesheet">
     <link href="index.css" type="text/css" rel="stylesheet">
@@ -31,7 +31,7 @@
     <section id="hero">
         <div class="container">
             <img src="mypics/mypic1.jpg">
-            <h1> Hi l'm Teo! l'm keen on learning how to code!</h1>
+            <h1>Hi, I'm Teo!<br>MIS Developer &amp; System Administrator at Agrohellas</h1>
         </div>
     </section>
 
@@ -42,16 +42,16 @@
                 <div class="aboutme-image"></div>
             </div>
             <div class="aboutme-text">
-                <p>Welcome to my programming journey! I am an Applied Informatics graduate passionate about building innovative web applications. I graduated from the Faculty of Applied Informatics at the University of Macedonia with an average of 7.3/10 and completed a six-month internship at the Pfizer Center of Digital Innovation.</p>
-                <p>Currently, I am enrolled in an MSc in Software Development and Cloud at UoM. As an MIS Developer at Agrohellas, I combine IT support with software development, optimizing ERP features using SQL and JavaScript, and managing CRM software to improve business efficiency.</p>
-                <p>Skilled in Java, JavaScript, and SQL, I’m passionate about Web Development, Software Engineering, and Full-Stack Development, and I’m eager to grow in fast-paced, technology-driven environments.</p>
+                <p>I'm an MIS Developer &amp; System Administrator at Agrohellas, where I combine IT infrastructure and support with software development for the company's business systems.</p>
+                <p>I hold a BSc and an MSc in Applied Informatics (Software Development and Cloud) from the University of Macedonia. During my studies I completed a six-month internship at the Pfizer Center of Digital Innovation.</p>
+                <p>Outside of work, I build websites and web applications for local businesses: from a booking system for barber shops to a daily menu site with its own admin panel.</p>
                 <h4>Skills</h4>
                 <ul>
                     <li><strong>Web Development:</strong> HTML5, CSS3, JavaScript</li>
-                    <li><strong>Backend Development:</strong> PHP, SQL</li>
-                    <li><strong>Programming Languages:</strong> Java</li>
-                    <li><strong>Frameworks:</strong> Spring Boot, Boostrap</li>
-                    <li><strong>Tools:</strong> GitHub, Postman, SSMS</li>
+                    <li><strong>Backend:</strong> Node.js, Express, PHP, Java, Spring Boot</li>
+                    <li><strong>Databases:</strong> SQL Server, PostgreSQL (Supabase), MongoDB</li>
+                    <li><strong>Reporting:</strong> Power BI</li>
+                    <li><strong>Tools:</strong> Git, GitHub, Postman, SSMS</li>
                 </ul>
                 <p>Feel free to explore some of my projects below.</p>
             </div>
@@ -61,16 +61,52 @@
     <section id="projects"> <!-- The navbar will transfer to the projects. -->
             <div id="projects"><!-- The navbar somehow goes right here or else it will go down, we need to keep it this way.-->
             <h2>Projects</h2>
-            <div class="projects"> <!-- Will hold the individual project elements with a class called projects. -->
-                
-                <div class="carapp">
-                    <div class="text">
-                        <h3 class="project-name">Car agency</h3>
-                            <p class="content">This Spring boot project contains only the back end code. It isn't currently supported on a live server.</p>
-                        <a class="button" href="https://github.com/TheodoreAndronikou/testRequestFinal/tree/master/src/main/java/com/example/testRequest" target="_blank">View Project</a>
+            <div class="featured">
+
+                <article class="feature">
+                    <img class="feature-img" src="mypics/koureio.png" alt="Booking system for barber shops, demo home page" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Online booking system for barber shops</h3>
+                        <p>A mobile-first site where customers see the free slots and book in under a minute, with a cancellation link and a calendar file (.ics). The owner manages the day from an admin panel. Double bookings are blocked by the database itself. Built as a template, so a new shop can be set up from the same project. Greek and English.</p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PostgreSQL</li><li>Supabase</li><li>GitHub Pages</li>
+                        </ul>
+                        <a class="feature-btn" href="demo/koureio/index.html" target="_blank" rel="noopener">Live demo</a>
+                        <p class="note">Demo with a sample shop: times are sample data and no booking is stored.</p>
                     </div>
-                </div>
-                
+                </article>
+
+                <article class="feature">
+                    <img class="feature-img" src="mypics/mageireio.png" alt="Daily menu site of a home-style restaurant in Thessaloniki" loading="lazy">
+                    <div class="feature-body">
+                        <h3>Daily menu site with admin panel</h3>
+                        <p>Website for a home-style restaurant in Thessaloniki. The staff update today's dishes from their phone and mark what is running out, so customers see what is available before they call. Includes the full menu, takeaway orders and an admin panel built for quick daily use.</p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PostgreSQL</li><li>Supabase</li><li>Cloudflare</li>
+                        </ul>
+                        <a class="feature-btn" href="https://mageireutamartiou.gr" target="_blank" rel="noopener">Live site</a>
+                    </div>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-img feature-img--text">
+                        <span>SQL Server</span><span>&rarr;</span><span>MongoDB</span><span>&rarr;</span><span>Power BI</span>
+                    </div>
+                    <div class="feature-body">
+                        <h3>Hybrid SQL/NoSQL audit logging system</h3>
+                        <p>My MSc thesis project. SQL Server triggers record every INSERT, UPDATE and DELETE in an ERP-like database, a sync service moves the changes to MongoDB, and a web app shows the audit log with filters, pagination and record history. Power BI dashboards read the data through a REST API.</p>
+                        <ul class="tags">
+                            <li>SQL Server</li><li>MongoDB</li><li>Node.js</li><li>Express</li><li>EJS</li><li>Power BI</li>
+                        </ul>
+                        <a class="feature-btn" href="https://github.com/TheodoreAndronikou/audit-app-node" target="_blank" rel="noopener">View code</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <h3 class="earlier-title">Earlier projects</h3>
+            <div class="projects"> <!-- Will hold the individual project elements with a class called projects. -->
+
                 <div class="weatherAPI-project">
                     <div class="text">
                         <h3 class="project-name">Weather API</h3>
@@ -78,7 +114,7 @@
                         <a class="button" href="./Weather API/weather-api.html" target="_blank">View Project</a>
                     </div>
                 </div>
-                
+
                 <div class="dragonsQuest-project">
                     <div class="text">
                         <h3 class="project-name">Role Playing Game</h3>
@@ -87,39 +123,7 @@
                     </div>
                 </div>
 
-                <div class="calorieCounter-project">
-                    <div class="text">
-                        <h3 class="project-name">Calorie Counter</h3>
-                            <p class="content">Do you want to calculate the calories you burned today? Try this project, built with HTML, CSS and JavaScript.</p>
-                        <a class="button" href="./Validation Form/project2.html" target="_blank">View Project</a>
-                    </div>
-                </div>
-
-                <div class="slotMachine-project">
-                    <div class="text">
-                        <h3 class="project-name">Slot Machine Game</h3>
-                            <p class="content">A simple slot machine game implemented using HTML, CSS, and JavaScript. Take a spin and see if luck is on your side!</p>
-                        <a class="button" href="./SLOT MACHINE PROJECT/slot_machine.html" target="_blank">View Project</a>
-                    </div>
-                </div>
-<!--
-                <div class="javascript-project">
-                    <div class="text">
-                        <h3 class="project-name">Java to JavaScript project</h3>
-                            <p class="content">This is a Java project converted in JavaScript to showcase an example of a OOP course at University.</p>
-                        <a class="button" href="./JavaToJavaScript/javascript.html" target="_blank">View Project</a>
-                    </div>
-                </div>
--->
-                <div class="musicPlayer-project">
-                    <div class="text">
-                            <h3 class="project-name">Music Player</h3>
-                            <p class="content">Listen to some of Quincy Larson's sample beats!</p>
-                        <a class="button" href="./Music Player/project3.html" target="_blank">View Project</a>
-                    </div>
-                </div>
-
-            </div> 
+            </div>
             </div>
     </section>
 
@@ -184,10 +188,9 @@
     <footer>
         <div class="container">
             <div class="copyright">
-                This site &copy; 2023 Theodore Andronikou
+                This site &copy; 2026 Theodore Andronikou
             </div>
             <div class="social-media">
-                <a href="https://www.facebook.com/profile.php?id=100028570727487" target="_blank"><i class="fa fa-facebook-f"></i></a>
                 <a href="https://www.linkedin.com/in/theodoros-andronikou-a14bb0259/" target="_blank"><i class="fa fa-linkedin"></i></a>
             </div>
         </div>
